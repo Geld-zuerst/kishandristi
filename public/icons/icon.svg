@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KisanDrishti AI">
+  <rect width="512" height="512" rx="112" fill="#1F5D3A"/>
+  <circle cx="256" cy="256" r="186" fill="#F7F4E8" opacity="0.1"/>
+  <path d="M120 356c42-116 144-198 272-212-18 124-96 226-226 244-16 2-32-12-46-32z" fill="#72A85A"/>
+  <path d="M144 342c54-68 126-126 218-168" stroke="#F7F4E8" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <circle cx="348" cy="176" r="46" fill="#E5B94B"/>
+  <circle cx="348" cy="176" r="22" fill="#1F5D3A"/>
+  <path d="M96 404c56-24 128-32 320-12" stroke="#8B5E3C" stroke-width="18" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1F5D3A;
+  --color-forest-dark: #16442A;
+  --color-forest-light: #2A784B;
+  --color-leaf: #72A85A;
+  --color-leaf-soft: #E9F3E4;
+  --color-cream: #F7F4E8;
+  --color-cream-dark: #ECE6D0;
+  --color-earth: #8B5E3C;
+  --color-earth-soft: #F3EAE2;
+  --color-harvest: #E5B94B;
+  --color-harvest-soft: #FCF5DF;
+  --color-ink: #1C2B21;
+  --color-muted: #526358;
+  --color-border: #D9D2BC;
+}
+
+:root {
+  color-scheme: light;
+  --bg-main: #F7F4E8;
+  --bg-card: #FFFFFF;
+  --text-main: #1C2B21;
+  --text-muted: #526358;
+  --brand-primary: #1F5D3A;
+  --brand-secondary: #72A85A;
+  --brand-earth: #8B5E3C;
+  --brand-harvest: #E5B94B;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family:
+    "Noto Sans Devanagari",
+    "Kohinoor Devanagari",
+    "Mukta",
+    "Mangal",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Large accessible touch targets and clear focus outlines */
+button,
+a,
+select,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #E5B94B;
+  outline-offset: 2px;
+}
+
+.tap-target {
+  min-height: 48px;
+}
+
+.tap-target-lg {
+  min-height: 56px;
+}
+
+/* Subtle organic field pattern for header/hero accents */
+.krishi-pattern {
+  background-image: radial-gradient(rgba(114, 168, 90, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

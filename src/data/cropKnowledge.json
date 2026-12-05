@@ -1,0 +1,1010 @@
+{
+  "version": "1.0.0",
+  "lastReviewed": "2026-12-05",
+  "sourceNote": "Curated safe field-scouting & preventive guidance aligned with ICAR / KVK general plant-health principles. No chemical dosages or automated prescriptions.",
+  "classes": {
+    "7": {
+      "classId": 7,
+      "cropId": "maize",
+      "rawLabel": "Corn (Maize) with Cercospora and Gray Leaf Spot",
+      "nameEn": "Maize Gray Leaf Spot (Cercospora)",
+      "nameHi": "मक्का का ग्रे लीफ स्पॉट (धूसर धब्बा रोग)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Fungal leaf spots that typically appear as long, narrow, rectangular tan-to-gray lesions bounded by leaf veins.",
+      "summaryHi": "पत्तियों की नसों के बीच लंबे, संकरे, भूरे या राख जैसे धब्बे दिखाई दे सकते हैं (फफूंद जनित लक्षण)।",
+      "alternativeExplanationsEn": [
+        "Other maize leaf blights (Northern Leaf Blight) can look similar at early stages.",
+        "Nitrogen or potassium deficiency and heat/water stress can also cause lower-leaf browning."
+      ],
+      "alternativeExplanationsHi": [
+        "शुरुआती अवस्था में नॉर्दर्न लीफ ब्लाइट या अन्य पत्ती धब्बे एक जैसे दिख सकते हैं।",
+        "नाइट्रोजन/पोटाश की कमी या पानी की कमी से भी निचली पत्तियाँ पीली-भूरी पड़ सकती हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Walk the field in a zig-zag pattern to see if spots are limited to a few lower leaves or spreading upward.",
+        "Remove and destroy severely affected lower leaves from small kitchen/seed plots only if practical without damaging healthy plants.",
+        "Avoid working inside wet maize foliage to reduce spreading spores from plant to plant."
+      ],
+      "immediatePrecautionsHi": [
+        "खेत के अलग-अलग हिस्सों में जाकर देखें कि धब्बे केवल निचली पत्तियों पर हैं या ऊपर भी फैल रहे हैं।",
+        "भीगी फसल में बार-बार आने-जाने से बचें ताकि संक्रमण स्वस्थ पौधों तक न फैले।",
+        "तेज़ हवा या ओस के समय अनावश्यक छूने या पत्ते तोड़ने से बचें।"
+      ],
+      "inspectMonitorEn": [
+        "Check whether lesions stay confined between parallel leaf veins (matchstick/rectangular shape).",
+        "Monitor the ear leaf and leaves above the cob — spread above the ear leaf needs faster expert attention.",
+        "Check field drainage and humidity in dense patches."
+      ],
+      "inspectMonitorHi": [
+        "देखें कि धब्बे पत्ती की सीधी नसों के बीच आयताकार (माचिस की तीली जैसे) दिखते हैं या नहीं।",
+        "भुट्टे के पास वाली पत्ती और उसके ऊपर की पत्तियों पर विशेष नजर रखें।",
+        "खेत में जल-जमाव और बहुत घनी बुवाई वाले हिस्सों की नमी जाँचें।"
+      ],
+      "preventiveMeasuresEn": [
+        "In the next season, rotate maize with pulses or oilseeds rather than continuous maize on the same plot.",
+        "Plough under or safely compost infected crop residue after harvest instead of leaving stalks exposed.",
+        "Maintain recommended plant spacing so air moves freely and leaves dry quickly."
+      ],
+      "preventiveMeasuresHi": [
+        "अगले मौसम में लगातार मक्का बोने के बजाय दलहन या तिलहन से फसल चक्र अपनाएँ।",
+        "कटाई के बाद रोगग्रस्त डंठल और पत्तियों को खेत से हटाकर अच्छी तरह नष्ट या सड़ाएँ।",
+        "बुवाई में उचित दूरी रखें ताकि हवा का संचार हो और पत्तियाँ जल्दी सूखें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray broad-spectrum chemical mixtures or unverified fungicides based solely on a phone photo.",
+        "Do not apply extra urea blindly, as lush soft foliage can worsen fungal leaf diseases."
+      ],
+      "avoidWhenUncertainHi": [
+        "केवल फ़ोन के फोटो के आधार पर बिना विशेषज्ञ सलाह के कोई भी रसायन या मिलावट वाला छिड़काव न करें।",
+        "बिना जाँच के अतिरिक्त यूरिया न डालें — ज़्यादा कोमल पत्तियों पर फफूंद जल्दी बढ़ सकती है।"
+      ],
+      "expertReferralEn": "If lesions are spreading onto upper leaves before tasseling or affecting more than 15–20% of plants, take 2–3 fresh leaf samples in a clean paper bag to your district KVK or call Kisan Call Centre (1800-180-1551).",
+      "expertReferralHi": "यदि मंजर निकलने से पहले ही ऊपरी पत्तियों पर धब्बे बढ़ रहे हैं या 15–20% से अधिक पौधे प्रभावित हैं, तो 2–3 ताज़ा पत्तियों के नमूने लेकर अपने जिले के कृषि विज्ञान केंद्र (KVK) जाएँ या किसान कॉल सेंटर (1800-180-1551) पर बात करें।"
+    },
+    "8": {
+      "classId": 8,
+      "cropId": "maize",
+      "rawLabel": "Corn (Maize) with Common Rust",
+      "nameEn": "Maize Common Rust",
+      "nameHi": "मक्का का रतुआ (कॉमन रस्ट)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Small, powdery, cinnamon-brown raised pustules scattered on both upper and lower leaf surfaces.",
+      "summaryHi": "पत्ती की ऊपरी और निचली दोनों सतहों पर छोटे, उभरे हुए कत्थई-भूरे पाउडर जैसे दाने दिखाई दे सकते हैं।",
+      "alternativeExplanationsEn": [
+        "Southern corn rust looks finer and brighter orange-tan on the upper leaf surface.",
+        "Insect feeding specks or dried mud/pollen specks can sometimes mimic early rust spots."
+      ],
+      "alternativeExplanationsHi": [
+        "सदर्न रस्ट के दाने अधिक छोटे और हल्के नारंगी हो सकते हैं।",
+        "कीटों के काटने के निशान या सूखी मिट्टी/पराग के कण भी कभी-कभी शुरुआती रतुआ जैसे लग सकते हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Gently rub a spot with a white tissue or clean finger: rust typically leaves rusty brown powder.",
+        "Check whether infection is mild (few spots on older leaves) or heavy across young upper leaves.",
+        "Avoid excess nitrogen top-dressing when rust is active."
+      ],
+      "immediatePrecautionsHi": [
+        "सफ़ेद कागज़ या साफ़ उंगली से हल्के से पोंछकर देखें — रतुआ में अक्सर भूरा पाउडर लग जाता है।",
+        "जाँचें कि दाने केवल पुरानी निचली पत्तियों पर हैं या नई ऊपरी पत्तियों पर भी तेजी से आ रहे हैं।",
+        "रोग दिखने पर अनावश्यक अतिरिक्त यूरिया न डालें।"
+      ],
+      "inspectMonitorEn": [
+        "Inspect both sides of leaves on 10–15 plants across the field.",
+        "Note cool, humid weather or morning dew, which favours rust development."
+      ],
+      "inspectMonitorHi": [
+        "खेत के 10–15 पौधों में पत्तियों के दोनों तरफ़ जाँच करें।",
+        "ठंडा-नमी वाला मौसम और सुबह की ओस रतुआ को बढ़ाती है, इसलिए मौसम पर ध्यान दें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Choose rust-tolerant maize hybrids/varieties recommended for your Bihar zone through KVK or state seed outlets.",
+        "Sow on time as recommended for Rabi or Kharif maize in your district."
+      ],
+      "preventiveMeasuresHi": [
+        "आगामी बुवाई में अपने क्षेत्र (KVK/सरकारी बीज केंद्र) द्वारा अनुशंसित रतुआ-सहनशील मक्का किस्में चुनें।",
+        "जिले के अनुसार सही समय पर बुवाई करें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not confuse harmless dust/pollen on leaves with rust and spray chemicals unnecessarily.",
+        "Never mix multiple pesticides together without qualified advice."
+      ],
+      "avoidWhenUncertainHi": [
+        "पत्तियों पर जमा धूल या पराग को रतुआ समझकर बिना वजह दवा न छिड़कें।",
+        "बिना कृषि सलाहकार के अलग-अलग दवाइयों को आपस में न मिलाएँ।"
+      ],
+      "expertReferralEn": "If rust pustules cover large areas of upper leaves during vegetative or flowering stages, consult your Block Agriculture Officer or KVK plant protection specialist.",
+      "expertReferralHi": "यदि फूल/मंजर आने की अवस्था से पहले ही ऊपरी पत्तियाँ रतुआ से ढक रही हैं, तो प्रखंड कृषि पदाधिकारी या KVK विशेषज्ञ से तुरंत परामर्श लें।"
+    },
+    "9": {
+      "classId": 9,
+      "cropId": "maize",
+      "rawLabel": "Corn (Maize) with Northern Leaf Blight",
+      "nameEn": "Maize Northern Leaf Blight",
+      "nameHi": "मक्का का नॉर्दर्न लीफ ब्लाइट (पत्ती झुलसा)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Large, cigar-shaped or boat-shaped grayish-green to tan lesions that can merge and dry out entire leaves.",
+      "summaryHi": "पत्तियों पर बड़े, नाव या सिगार के आकार के भूरे-सलेटी झुलसे धब्बे, जो बढ़कर पूरी पत्ती को सुखा सकते हैं।",
+      "alternativeExplanationsEn": [
+        "Severe sun scorch, herbicide drift, or drought stress can cause large dry patches on leaves.",
+        "Stem borer injury or root damage can also cause upper leaves to dry."
+      ],
+      "alternativeExplanationsHi": [
+        "तेज़ धूप से झुलसन, खरपतवारनाशी का असर या सूखे से भी पत्तियाँ बड़े हिस्सों में सूख सकती हैं।",
+        "तना छेदक या जड़ की समस्या से भी पत्तियाँ सूखती हुई दिख सकती हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Check if lesions start from lower leaves and move upward toward the cob.",
+        "Ensure field has no stagnant water and check stems/roots to rule out borer or root rot.",
+        "Contact an agricultural expert promptly if upper leaves are blighting near tasseling/silking."
+      ],
+      "immediatePrecautionsHi": [
+        "देखें कि झुलसे धब्बे निचली पत्तियों से शुरू होकर भुट्टे की ओर बढ़ रहे हैं या नहीं।",
+        "खेत में पानी न रुकने दें और तने/जड़ की जाँच भी करें ताकि कीट या सड़न का भ्रम न रहे।",
+        "यदि मंजर/भुट्टा बनते समय ऊपरी पत्तियाँ झुलस रही हैं तो शीघ्र विशेषज्ञ से संपर्क करें।"
+      ],
+      "inspectMonitorEn": [
+        "Measure/observe whether lesions are long boat-shaped (2.5–15 cm) rather than tiny spots.",
+        "Check neighbouring maize fields to see if weather-driven blight is spreading locally."
+      ],
+      "inspectMonitorHi": [
+        "ध्यान दें कि धब्बे लंबे नाव के आकार के हैं या छोटे बिंदु जैसे।",
+        "आस-पास के खेतों में भी जाँचें कि कहीं नमी वाले मौसम से यह झुलसा फैल तो नहीं रहा।"
+      ],
+      "preventiveMeasuresEn": [
+        "Practice crop rotation with non-cereal crops and manage previous maize stubble properly.",
+        "Use KVK-recommended tolerant varieties and balanced fertilizer (not excess nitrogen)."
+      ],
+      "preventiveMeasuresHi": [
+        "गैर-अनाज फसलों (जैसे दलहन) के साथ फसल चक्र अपनाएँ और पुराने डंठल नष्ट करें।",
+        "संतुलित उर्वरक और KVK द्वारा अनुशंसित सहनशील किस्मों का उपयोग करें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not assume herbicide burn or drought scorching is fungal blight without inspecting the pattern.",
+        "Avoid unprescribed chemical sprays."
+      ],
+      "avoidWhenUncertainHi": [
+        "दवा के जलने (हर्बिसाइड बर्न) या सूखे की झुलसन को बिना जाँच के रोग न मान लें।",
+        "बिना प्रमाणित सलाह के कोई रासायनिक छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Because leaf blight near flowering can affect grain filling, consult your district KVK or Kisan Call Centre (1800-180-1551) with clear photos and plant samples.",
+      "expertReferralHi": "फूल और दाना भरते समय पत्ती झुलसा उपज को प्रभावित कर सकता है — स्पष्ट फोटो और पत्ती के नमूने के साथ KVK या किसान कॉल सेंटर (1800-180-1551) से सलाह लें।"
+    },
+    "10": {
+      "classId": 10,
+      "cropId": "maize",
+      "rawLabel": "Healthy Corn (Maize) Plant",
+      "nameEn": "Healthy Maize Leaf (No Supported Leaf Disease Detected)",
+      "nameHi": "स्वस्थ मक्का पत्ती (प्रमुख पत्ती रोग के लक्षण नहीं दिखे)",
+      "isHealthy": true,
+      "severityHint": "low",
+      "summaryEn": "The photographed maize leaf appears healthy within the model's supported leaf classes.",
+      "summaryHi": "मॉडल के अनुसार फोटो में दिख रही मक्का की पत्ती सामान्य और स्वस्थ प्रतीत होती है।",
+      "alternativeExplanationsEn": [
+        "Problems on roots, stems (like stem borer), cobs, or other parts of the field cannot be seen in a single leaf photo."
+      ],
+      "alternativeExplanationsHi": [
+        "एक पत्ती के फोटो से जड़, तने (जैसे तना छेदक), भुट्टे या पूरे खेत की स्थिति का पता नहीं चल सकता।"
+      ],
+      "immediatePrecautionsEn": [
+        "If you still notice wilting, yellowing, or holes in other plants, inspect stems, whorls, and soil moisture.",
+        "Keep regular field scouting every 4–5 days."
+      ],
+      "immediatePrecautionsHi": [
+        "यदि खेत के अन्य पौधों में मुरझाना, पीलापन या छेद दिख रहे हैं, तो पोंगली (ह्वोरल), तना और मिट्टी की नमी जरूर जाँचें।",
+        "हर 4–5 दिन में खेत की नियमित निगरानी जारी रखें।"
+      ],
+      "inspectMonitorEn": [
+        "Check the central whorl for fall armyworm or stem borer feeding signs.",
+        "Check soil moisture and drainage after heavy rain or irrigation."
+      ],
+      "inspectMonitorHi": [
+        "पौधे की बीच की पोंगली में फॉल आर्मीवर्म या तना छेदक के लक्षण (छेद/चूरा) जाँचते रहें।",
+        "सिंचाई या बारिश के बाद जल निकासी की जाँच करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Keep bunds clean of weeds and follow balanced nutrient and irrigation schedules."
+      ],
+      "preventiveMeasuresHi": [
+        "मेड़ और खेत से खरपतवार नियंत्रित रखें तथा संतुलित खाद-पानी दें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray preventive pesticides unnecessarily when the crop is healthy."
+      ],
+      "avoidWhenUncertainHi": [
+        "फसल स्वस्थ होने पर बिना जरूरत रासायनिक छिड़काव न करें।"
+      ],
+      "expertReferralEn": "If symptoms exist elsewhere on the plant that did not show in this photo, contact your local KVK or Kisan Call Centre (1800-180-1551).",
+      "expertReferralHi": "यदि पौधे के किसी अन्य हिस्से में समस्या है जो इस फोटो में नहीं दिख रही, तो KVK या किसान कॉल सेंटर (1800-180-1551) से पूछें।"
+    },
+    "18": {
+      "classId": 18,
+      "cropId": "bell-pepper",
+      "rawLabel": "Bell Pepper with Bacterial Spot",
+      "nameEn": "Bell Pepper Bacterial Spot",
+      "nameHi": "शिमला मिर्च का बैक्टीरियल स्पॉट (जीवाणु धब्बा)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Small water-soaked spots on leaves that turn dark brown/black with a yellowish halo; affected leaves may drop early.",
+      "summaryHi": "पत्तियों पर छोटे पानी-भीगे जैसे धब्बे जो बाद में गहरे भूरे/काले होकर पीले किनारे दिखा सकते हैं और पत्तियाँ झड़ सकती हैं।",
+      "alternativeExplanationsEn": [
+        "Fungal leaf spots (Cercospora/frog-eye spot) or spray burn can look very similar.",
+        "Magnesium or calcium deficiency can also cause spotting on older leaves."
+      ],
+      "alternativeExplanationsHi": [
+        "फफूंद जनित धब्बे या दवा के छिड़काव से जलन भी इसी तरह दिख सकती है।",
+        "पोषक तत्वों की कमी से भी पत्तियों पर धब्बे आ सकते हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Avoid overhead watering or working in the crop while leaves are wet, as bacteria spread rapidly in water splashes.",
+        "Keep healthy seedlings separate from symptomatic plants in nursery beds."
+      ],
+      "immediatePrecautionsHi": [
+        "ऊपर से फव्वारे की तरह पानी न दें और भीगी पत्तियों को छूने से बचें — पानी के छींटों से जीवाणु तेजी से फैलते हैं।",
+        "नर्सरी या बिचड़े में रोगग्रस्त पौधों को स्वस्थ पौधों से अलग रखें।"
+      ],
+      "inspectMonitorEn": [
+        "Check stems and young fruits for raised scab-like spots.",
+        "Check whether spots feel greasy/water-soaked from the underside."
+      ],
+      "inspectMonitorHi": [
+        "तने और छोटे फलों पर भी उभरे हुए धब्बे या दाग जाँचें।",
+        "पत्ती के निचले हिस्से में पानी-भीगे जैसे धब्बे देखें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Always use clean, disease-free seed/nursery seedlings and rotate away from solanaceous crops (tomato, potato, brinjal, chilli).",
+        "Remove heavily infected plant debris after harvest."
+      ],
+      "preventiveMeasuresHi": [
+        "हमेशा स्वस्थ नर्सरी/बीज का उपयोग करें और टमाटर, आलू, बैंगन, मिर्च कुल की फसलों से फसल चक्र अपनाएँ।",
+        "फसल के बाद रोगग्रस्त अवशेष खेत से हटा दें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not use random antibiotics or chemical sprays without agricultural expert guidance."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना कृषि विशेषज्ञ की सलाह के किसी भी एंटीबायोटिक या रासायनिक दवा का छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Consult your district KVK horticulture/plant protection expert before applying any bactericide or copper spray.",
+      "expertReferralHi": "किसी भी दवा के उपयोग से पहले अपने जिले के KVK बागवानी/पौध संरक्षण विशेषज्ञ से सलाह लें।"
+    },
+    "19": {
+      "classId": 19,
+      "cropId": "bell-pepper",
+      "rawLabel": "Healthy Bell Pepper Plant",
+      "nameEn": "Healthy Bell Pepper Leaf",
+      "nameHi": "स्वस्थ शिमला मिर्च पत्ती",
+      "isHealthy": true,
+      "severityHint": "low",
+      "summaryEn": "The photographed bell pepper leaf appears healthy within the model's supported classes.",
+      "summaryHi": "फोटो में दिख रही शिमला मिर्च की पत्ती सामान्य और स्वस्थ प्रतीत होती है।",
+      "alternativeExplanationsEn": [
+        "Root wilt, thrips/mites curling young shoots, or fruit rot will not show on a single healthy leaf photo."
+      ],
+      "alternativeExplanationsHi": [
+        "जड़ सड़न, थ्रिप्स/माइट्स से ऊपर की पत्तियाँ मुड़ना या फल सड़न एक स्वस्थ पत्ती के फोटो में नहीं दिखते।"
+      ],
+      "immediatePrecautionsEn": [
+        "Inspect new growing tips and undersides of leaves for thrips, mites, or aphids."
+      ],
+      "immediatePrecautionsHi": [
+        "पौधे के नए ऊपरी कल्लों और पत्तियों की निचली सतह पर थ्रिप्स या माइट्स की जाँच करते रहें।"
+      ],
+      "inspectMonitorEn": [
+        "Check soil drainage around the root collar so plants do not suffer collar rot."
+      ],
+      "inspectMonitorHi": [
+        "पौधे की जड़ के पास पानी जमा न होने दें ताकि जड़ गलन न हो।"
+      ],
+      "preventiveMeasuresEn": [
+        "Maintain clean weeding, staking/support, and regular monitoring."
+      ],
+      "preventiveMeasuresHi": [
+        "निराई-गुड़ाई और खेत की स्वच्छता बनाए रखें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Avoid unnecessary chemical sprays when no symptoms are confirmed."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना लक्षण दिखे अनावश्यक रासायनिक छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Reach out to KVK or 1800-180-1551 if you notice wilting or fruit problems.",
+      "expertReferralHi": "मुरझाने या फल से जुड़ी समस्या दिखने पर KVK या 1800-180-1551 पर संपर्क करें।"
+    },
+    "20": {
+      "classId": 20,
+      "cropId": "potato",
+      "rawLabel": "Potato with Early Blight",
+      "nameEn": "Potato Early Blight",
+      "nameHi": "आलू का अगेती झुलसा (अर्ली ब्लाइट)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Brown-to-black circular spots with target-like concentric rings, usually starting on older lower leaves.",
+      "summaryHi": "मुख्यतः निचली पुरानी पत्तियों पर भूरे-काले गोल धब्बे जिनमें छल्ले (टार्गेट रिंग) जैसे घेरे दिख सकते हैं।",
+      "alternativeExplanationsEn": [
+        "Potato Late Blight spreads much faster in cool wet fog and shows pale green/dark water-soaked patches with white fuzz underneath.",
+        "Potassium deficiency or natural lower-leaf aging near maturity can resemble early blight."
+      ],
+      "alternativeExplanationsHi": [
+        "पछेती झुलसा (लेट ब्लाइट) ठंडे कोहरे-नमी में बहुत तेज़ी से फैलता है और उसमें पानी-भीगे काले धब्बों के नीचे सफ़ेद रूई जैसी परत दिखती है।",
+        "पोटाश की कमी या फसल पकने पर पुरानी पत्तियाँ सूखना भी अगेती झुलसा जैसा लग सकता है।"
+      ],
+      "immediatePrecautionsEn": [
+        "Check whether spots have clear dry concentric rings (Early Blight) vs rapid wet rotting with white mould under leaves (Late Blight).",
+        "Avoid over-irrigation and ensure furrows drain excess moisture.",
+        "Keep balanced plant nutrition; stressed/underfed plants get Early Blight more easily."
+      ],
+      "immediatePrecautionsHi": [
+        "ध्यान से देखें कि धब्बों में सूखे गोल घेरे (अगेती झुलसा) हैं या पत्तियों के नीचे सफ़ेद फफूंद के साथ तेज़ गलन (पछेती झुलसा) है।",
+        "अधिक सिंचाई न करें और मेड़ों के बीच पानी जमा न होने दें।",
+        "पौधे कमजोर न रहें — संतुलित पोषण और नमी का ध्यान रखें।"
+      ],
+      "inspectMonitorEn": [
+        "Inspect lower leaves first and check if spots are moving upward.",
+        "Watch local weather carefully: cold fog and high humidity can trigger dangerous Late Blight."
+      ],
+      "inspectMonitorHi": [
+        "पहले निचली पत्तियाँ देखें और ध्यान दें कि रोग ऊपर की ओर बढ़ रहा है या नहीं।",
+        "सर्द कोहरे और बदली वाले मौसम में विशेष सावधानी रखें क्योंकि तब पछेती झुलसा का खतरा बढ़ता है।"
+      ],
+      "preventiveMeasuresEn": [
+        "Use certified disease-free seed tubers and avoid planting potatoes continuously in the same field.",
+        "Do proper earthing-up (मिट्टी चढ़ाना) to protect developing tubers."
+      ],
+      "preventiveMeasuresHi": [
+        "हमेशा प्रमाणित स्वस्थ बीज (कंद) का उपयोग करें और फसल चक्र अपनाएँ।",
+        "समय पर मेड़ों पर मिट्टी चढ़ाएँ ताकि कंद सुरक्षित रहें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not confuse Late Blight with Early Blight; never delay expert consultation during cold humid weather.",
+        "Do not apply unverified pesticide mixtures or wrong doses."
+      ],
+      "avoidWhenUncertainHi": [
+        "कोहरे-नमी के मौसम में पछेती झुलसा को हल्का न समझें और बिना विशेषज्ञ सलाह के गलत दवा या मात्रा न छिड़कें।"
+      ],
+      "expertReferralEn": "If blight is spreading rapidly across the field, contact your district KVK (e.g., Nalanda/Patna/Samastipur KVK) or call 1800-180-1551 immediately.",
+      "expertReferralHi": "यदि झुलसा पूरे खेत में तेजी से फैल रहा है, तो तुरंत अपने जिले के KVK या किसान कॉल सेंटर (1800-180-1551) से संपर्क करें।"
+    },
+    "21": {
+      "classId": 21,
+      "cropId": "potato",
+      "rawLabel": "Potato with Late Blight",
+      "nameEn": "Potato Late Blight",
+      "nameHi": "आलू का पछेती झुलसा (लेट ब्लाइट)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Dark brown/black water-soaked blotches on leaves or stems that can destroy a crop rapidly during cool, humid, foggy weather.",
+      "summaryHi": "पत्तियों व तनों पर काले-भूरे पानी-भीगे धब्बे; ठंड, कोहरे और नमी में यह बहुत तेजी से पूरी फसल को नुकसान पहुँचा सकता है।",
+      "alternativeExplanationsEn": [
+        "Frost injury or Early Blight can look similar at early stages, though Late Blight often shows whitish downy growth on the underside in morning humidity."
+      ],
+      "alternativeExplanationsHi": [
+        "पाला (ठंड से नुकसान) या अगेती झुलसा भी शुरुआती दौर में मिलते-जुलते दिख सकते हैं, पर पछेती झुलसा में सुबह पत्ती के नीचे सफ़ेद परत दिख सकती है।"
+      ],
+      "immediatePrecautionsEn": [
+        "Treat this as an urgent alert: inspect the underside of affected leaves early in the morning for white fuzzy growth.",
+        "Stop excessive irrigation immediately while wet/foggy conditions persist.",
+        "Contact your KVK or Block Agriculture Officer the same day for verified regional advisory."
+      ],
+      "immediatePrecautionsHi": [
+        "इसे गंभीर चेतावनी मानें: सुबह के समय प्रभावित पत्ती के नीचे सफ़ेद फफूंद जैसी परत की जाँच करें।",
+        "कोहरा या नमी होने पर तुरंत सिंचाई रोक दें।",
+        "उसी दिन KVK या प्रखंड कृषि कार्यालय से प्रमाणित क्षेत्रीय सलाह लें।"
+      ],
+      "inspectMonitorEn": [
+        "Check stems and neighbouring potato patches immediately.",
+        "Do not leave infected haulms/tubers piled near the field."
+      ],
+      "inspectMonitorHi": [
+        "तने और खेत के अन्य हिस्सों में तुरंत जाँच करें।",
+        "रोगग्रस्त पत्तियाँ या सड़े आलू खेत के किनारे खुले में न छोड़ें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Plant healthy, certified tubers and ensure proper ridge height (earthing-up) so spores do not wash down onto tubers.",
+        "Cut and remove severely blighted haulms before harvest as advised by local agronomists to protect tubers."
+      ],
+      "preventiveMeasuresHi": [
+        "स्वस्थ प्रमाणित बीज का उपयोग करें और मेड़ की ऊँचाई सही रखें ताकि कंदों तक संक्रमण न पहुँचे।",
+        "कटाई से पहले विशेषज्ञ की सलाह के अनुसार रोगग्रस्त पत्तियाँ/तना हटाकर कंद सुरक्षित करें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not wait several days during foggy weather hoping it will clear on its own.",
+        "Do not buy unlabelled chemical packets or mix random sprays."
+      ],
+      "avoidWhenUncertainHi": [
+        "कोहरे-बदली में इंतज़ार न करें — देरी से पूरा खेत खराब हो सकता है।",
+        "बिना लेबल वाली दवाइयाँ या अनुमान से घोल बनाकर छिड़काव न करें।"
+      ],
+      "expertReferralEn": "URGENT: Contact your district KVK plant protection unit, Block Agriculture Officer, or Kisan Call Centre (1800-180-1551) immediately for official Late Blight advisory.",
+      "expertReferralHi": "अत्यावश्यक: पछेती झुलसा की पुष्टि व सुरक्षित प्रबंधन के लिए तुरंत अपने जिले के KVK, प्रखंड कृषि कार्यालय या 1800-180-1551 पर संपर्क करें।"
+    },
+    "22": {
+      "classId": 22,
+      "cropId": "potato",
+      "rawLabel": "Healthy Potato Plant",
+      "nameEn": "Healthy Potato Leaf",
+      "nameHi": "स्वस्थ आलू पत्ती",
+      "isHealthy": true,
+      "severityHint": "low",
+      "summaryEn": "The photographed potato leaf appears healthy within the model's supported classes.",
+      "summaryHi": "मॉडल के अनुसार फोटो में दिख रही आलू की पत्ती स्वस्थ प्रतीत होती है।",
+      "alternativeExplanationsEn": [
+        "Tuber-borne problems, cutworms, viral curling on upper shoots, or early weather stress elsewhere in the field may not appear in this single leaf photo."
+      ],
+      "alternativeExplanationsHi": [
+        "एक पत्ती के फोटो से कंद की सड़न, कजरा कीट (कटवा) या खेत के दूसरे हिस्से के लक्षण नहीं दिख सकते।"
+      ],
+      "immediatePrecautionsEn": [
+        "Keep checking the field daily during foggy or humid winter mornings for any dark water-soaked blight spots."
+      ],
+      "immediatePrecautionsHi": [
+        "सर्दियों में कोहरे या बदली वाले दिनों में रोज़ सुबह खेत की जाँच करते रहें।"
+      ],
+      "inspectMonitorEn": [
+        "Check soil moisture and undersides of lower leaves."
+      ],
+      "inspectMonitorHi": [
+        "मिट्टी की नमी और निचली पत्तियों के निचले हिस्से को समय-समय पर देखें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Maintain proper earthing-up and clean field edges."
+      ],
+      "preventiveMeasuresHi": [
+        "समय पर मिट्टी चढ़ाएँ और मेड़ों को साफ रखें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray fungicides blindly without symptoms or local weather advisories."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना लक्षण या मौसम चेतावनी के अनावश्यक छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Check local KVK weather-based potato advisories during December–January.",
+      "expertReferralHi": "दिसंबर–जनवरी में अपने जिले के KVK की मौसम आधारित सलाह पर ध्यान दें।"
+    },
+    "25": {
+      "classId": 25,
+      "cropId": "squash",
+      "rawLabel": "Squash with Powdery Mildew",
+      "nameEn": "Squash / Gourd Powdery Mildew",
+      "nameHi": "कद्दू वर्गीय फसल में पाउडरी मिल्ड्यू (चूर्णिल आसिता)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "White, powdery, flour-like coating on leaf surfaces and stems. Note: the offline model has no 'Healthy Squash' class, so verify visually that white powder is actually present.",
+      "summaryHi": "पत्तियों और तनों पर सफ़ेद आटे जैसा चूर्ण। ध्यान दें: ऑफ़लाइन मॉडल में 'स्वस्थ कद्दू' की श्रेणी नहीं है, इसलिए खुद भी देखें कि सफ़ेद पाउडर वास्तव में है या नहीं।",
+      "alternativeExplanationsEn": [
+        "Whitewash, dried spray residue, dust, or Downy Mildew (yellow angular patches with gray undersides) can look different upon close inspection.",
+        "Because this model lacks a Healthy Squash class, a healthy leaf may be misclassified as Powdery Mildew!"
+      ],
+      "alternativeExplanationsHi": [
+        "धूल, छिड़काव का सूखा निशान या डाउनी मिल्ड्यू (पीले कोणीय धब्बे) अलग हो सकते हैं।",
+        "चूँकि ऑफ़लाइन मॉडल में स्वस्थ कद्दू पत्ती की श्रेणी नहीं है, स्वस्थ पत्ती भी इस श्रेणी में दिख सकती है — कृपया आँखों से पुष्टि जरूर करें।"
+      ],
+      "immediatePrecautionsEn": [
+        "Look closely with your own eyes: only treat this as Powdery Mildew if there is actual white powdery fungal growth on the leaves.",
+        "Remove heavily coated older leaves carefully from small plots and improve air circulation."
+      ],
+      "immediatePrecautionsHi": [
+        "अपनी आँखों से जाँच करें: यदि पत्ती पर वास्तव में सफ़ेद आटे जैसा पाउडर दिखे, तभी इसे पाउडरी मिल्ड्यू मानें।",
+        "छोटे क्षेत्र में बहुत अधिक सफ़ेद पाउडर वाली पुरानी पत्तियों को सावधानी से हटा दें और हवा का संचार बढ़ाएँ।"
+      ],
+      "inspectMonitorEn": [
+        "Check both upper and lower leaf surfaces and shaded vines."
+      ],
+      "inspectMonitorHi": [
+        "लताओं के छायादार हिस्सों और पत्तियों की दोनों सतहों की जाँच करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Avoid overcrowding vines and avoid wetting foliage in late evening."
+      ],
+      "preventiveMeasuresHi": [
+        "लताओं को बहुत घना न होने दें और शाम को पत्तियों पर पानी न डालें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray based on this result alone if the leaf actually looks clean and green."
+      ],
+      "avoidWhenUncertainHi": [
+        "यदि पत्ती वास्तव में हरी और साफ है तो केवल इस अनुमान पर कोई छिड़काव न करें।"
+      ],
+      "expertReferralEn": "If white powdery patches are spreading across young leaves, ask your district KVK horticulture advisor.",
+      "expertReferralHi": "यदि नई पत्तियों पर सफ़ेद पाउडर तेजी से फैल रहा है, तो जिले के KVK बागवानी विशेषज्ञ से सलाह लें।"
+    },
+    "28": {
+      "classId": 28,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Bacterial Spot",
+      "nameEn": "Tomato Bacterial Spot",
+      "nameHi": "टमाटर का बैक्टीरियल स्पॉट (जीवाणु धब्बा)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Small dark water-soaked spots on tomato leaves that may turn greasy brown/black; leaves can yellow and drop.",
+      "summaryHi": "टमाटर की पत्तियों पर छोटे गहरे पानी-भीगे धब्बे जो काले-भूरे हो सकते हैं और पत्तियाँ पीली पड़कर झड़ सकती हैं।",
+      "alternativeExplanationsEn": [
+        "Septoria Leaf Spot or Early Blight can look very similar without magnification.",
+        "Rain splash mud or chemical burn can create dark speckles."
+      ],
+      "alternativeExplanationsHi": [
+        "सेप्टोरिया लीफ स्पॉट या अगेती झुलसा भी काफी हद तक एक जैसे दिख सकते हैं।",
+        "बारिश के मिट्टी के छींटे या दवा से जलन भी काले धब्बे बना सकती है।"
+      ],
+      "immediatePrecautionsEn": [
+        "Avoid handling or pruning tomato plants when wet with dew or rain.",
+        "Avoid overhead irrigation; water near the base/furrows."
+      ],
+      "immediatePrecautionsHi": [
+        "ओस या बारिश में भीगे पौधों की छंटाई या बंधाई न करें।",
+        "ऊपर से छिड़काव सिंचाई न करें — जड़/नाली के पास पानी दें।"
+      ],
+      "inspectMonitorEn": [
+        "Check young leaves, stems, and green fruits for raised scab-like spots."
+      ],
+      "inspectMonitorHi": [
+        "नई पत्तियों, तनों और हरे टमाटरों पर भी छोटे उभरे धब्बों की जाँच करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Use healthy seedlings, stake plants for airflow, and rotate away from tomato/potato/chilli/brinjal."
+      ],
+      "preventiveMeasuresHi": [
+        "स्वस्थ बिचड़ा लगाएँ, पौधों को सहारा (स्टेकिंग) दें और टमाटर-आलू-मिर्च कुल से फसल चक्र अपनाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not mix random bactericides or fungicides without verified expert advice."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना विशेषज्ञ परामर्श के कोई भी बैक्टीरिसाइड या फफूंदनाशी न मिलाएँ।"
+      ],
+      "expertReferralEn": "Consult your district KVK or Kisan Call Centre (1800-180-1551) if spots spread to fruits and upper shoots.",
+      "expertReferralHi": "यदि धब्बे फलों और ऊपरी कल्लों पर बढ़ रहे हैं, तो KVK या 1800-180-1551 से सलाह लें।"
+    },
+    "29": {
+      "classId": 29,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Early Blight",
+      "nameEn": "Tomato Early Blight",
+      "nameHi": "टमाटर का अगेती झुलसा (अर्ली ब्लाइट)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Dark brown spots with concentric target rings and yellow halos, typically beginning on older bottom leaves.",
+      "summaryHi": "मुख्यतः निचली पुरानी पत्तियों पर गहरे भूरे गोल धब्बे जिनमें छल्ले जैसे घेरे और चारों ओर पीलापन दिख सकता है।",
+      "alternativeExplanationsEn": [
+        "Septoria Leaf Spot (smaller gray-centered spots) or Late Blight can co-occur or look similar."
+      ],
+      "alternativeExplanationsHi": [
+        "सेप्टोरिया धब्बा रोग (छोटे सफ़ेद-सलेटी केंद्र वाले धब्बे) या पछेती झुलसा एक जैसे दिख सकते हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Carefully remove heavily spotted bottom leaves touching the soil and dispose of them away from the field.",
+        "Mulch under plants so soil does not splash onto lower leaves during watering."
+      ],
+      "immediatePrecautionsHi": [
+        "मिट्टी को छूती हुई बहुत प्रभावित निचली पत्तियों को सावधानी से हटाकर खेत से दूर नष्ट करें।",
+        "पौधों के नीचे सूखी पलवार (मल्च) बिछाएँ ताकि पानी देते समय मिट्टी के छींटे पत्तियों पर न पड़ें।"
+      ],
+      "inspectMonitorEn": [
+        "Check lower stems near the soil line and watch whether spots climb upward."
+      ],
+      "inspectMonitorHi": [
+        "जमीन के पास के तने और ऊपर की पत्तियों पर धब्बों के बढ़ने की निगरानी करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Stake tomato plants, space properly, and practice 2–3 year crop rotation."
+      ],
+      "preventiveMeasuresHi": [
+        "पौधों को डंडे/तार से सहारा दें, उचित दूरी रखें और 2–3 वर्ष का फसल चक्र अपनाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray unverified chemicals or ignore stem lesions."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना जाँच के रासायनिक छिड़काव न करें और तने के धब्बों को अनदेखा न करें।"
+      ],
+      "expertReferralEn": "If upper foliage or stems show dark lesions, consult your KVK plant protection specialist.",
+      "expertReferralHi": "यदि ऊपरी पत्तियों या तनों पर काले धब्बे दिखें तो KVK विशेषज्ञ से संपर्क करें।"
+    },
+    "30": {
+      "classId": 30,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Late Blight",
+      "nameEn": "Tomato Late Blight",
+      "nameHi": "टमाटर का पछेती झुलसा (लेट ब्लाइट)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Large dark water-soaked patches on leaves and stems that collapse rapidly in cool, wet, foggy weather.",
+      "summaryHi": "पत्तियों व तनों पर बड़े काले पानी-भीगे धब्बे जो ठंड, कोहरे और नमी में बहुत तेज़ी से पूरी फसल को गला सकते हैं।",
+      "alternativeExplanationsEn": [
+        "Severe Early Blight or cold/frost damage can resemble Late Blight, though Late Blight spreads rapidly across stems and fruits."
+      ],
+      "alternativeExplanationsHi": [
+        "पाला या गंभीर अगेती झुलसा भी मिलते-जुलते दिख सकते हैं, पर पछेती झुलसा तने और हरे फलों को भी तेज़ी से सड़ाता है।"
+      ],
+      "immediatePrecautionsEn": [
+        "Inspect stems and green fruits immediately; stop overhead watering and avoid working in wet fields.",
+        "Seek same-day advice from your KVK or Block Agriculture Officer."
+      ],
+      "immediatePrecautionsHi": [
+        "तुरंत तनों और फलों की जाँच करें; सिंचाई रोकें और भीगी फसल में घूमने से बचें।",
+        "उसी दिन KVK या प्रखंड कृषि कार्यालय से सलाह लें।"
+      ],
+      "inspectMonitorEn": [
+        "Look for white downy mildew ring on the underside of lesions in early morning."
+      ],
+      "inspectMonitorHi": [
+        "सुबह के समय धब्बों के नीचे सफ़ेद फफूंद की परत की जाँच करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Ensure good airflow, staking, clean seedbeds, and prompt removal of infected crop debris."
+      ],
+      "preventiveMeasuresHi": [
+        "पौधों को सहारा दें, हवा का संचार रखें और संक्रमित अवशेष तुरंत हटाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not delay action in cold humid weather or use unlabelled chemical mixtures."
+      ],
+      "avoidWhenUncertainHi": [
+        "ठंडे-नमी वाले मौसम में देरी न करें और बिना लेबल वाली दवा न डालें।"
+      ],
+      "expertReferralEn": "URGENT: Contact your district KVK or Kisan Call Centre (1800-180-1551) immediately.",
+      "expertReferralHi": "अत्यावश्यक: तुरंत अपने जिले के KVK या किसान कॉल सेंटर (1800-180-1551) से संपर्क करें।"
+    },
+    "31": {
+      "classId": 31,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Leaf Mold",
+      "nameEn": "Tomato Leaf Mold",
+      "nameHi": "टमाटर का लीफ मोल्ड (पत्ती फफूंद)",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Pale yellow spots on the upper leaf surface with olive-green to velvety purplish mould on the underside, common in high humidity.",
+      "summaryHi": "पत्ती की ऊपरी सतह पर हल्के पीले धब्बे और निचली सतह पर मखमली जैतून-हरी या भूरी फफूंद (ज़्यादा नमी में आम)।",
+      "alternativeExplanationsEn": [
+        "Nutrient deficiency (magnesium/manganese) can also cause yellow patches between veins on upper surfaces without velvety mould underneath."
+      ],
+      "alternativeExplanationsHi": [
+        "मैग्नीशियम या अन्य पोषक तत्व की कमी से भी ऊपरी पत्ती पीली पड़ सकती है, पर उसमें नीचे मखमली फफूंद नहीं होती।"
+      ],
+      "immediatePrecautionsEn": [
+        "Turn the leaf over and check the underside for velvety olive-brown fungal growth.",
+        "Improve airflow (especially in polyhouses/dense rows) and water only at soil level in the morning."
+      ],
+      "immediatePrecautionsHi": [
+        "पत्ती को पलटकर नीचे की सतह पर मखमली जैतून-भूरी फफूंद जाँचें।",
+        "पॉलीहाउस या घनी फसल में हवा का संचार बढ़ाएँ और सुबह के समय केवल जड़ में पानी दें।"
+      ],
+      "inspectMonitorEn": [
+        "Check lower shaded leaves first and monitor humidity."
+      ],
+      "inspectMonitorHi": [
+        "पहले निचली छायादार पत्तियाँ देखें और खेत/पॉलीहाउस की नमी कम करने पर ध्यान दें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Prune excess lower leaves/suckers for ventilation and keep wider row spacing."
+      ],
+      "preventiveMeasuresHi": [
+        "हवा के बेहतर प्रवाह के लिए नीचे की अनावश्यक पत्तियाँ हटाएँ और कतारों में उचित दूरी रखें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray evening water over foliage or apply random sprays without checking leaf undersides."
+      ],
+      "avoidWhenUncertainHi": [
+        "शाम के समय पत्तियों पर पानी न डालें और निचली सतह देखे बिना छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Consult your KVK horticulture advisor if mould spreads in polyhouse or open-field tomatoes.",
+      "expertReferralHi": "यदि पॉलीहाउस या खेत में यह समस्या बढ़ रही है तो KVK बागवानी विशेषज्ञ से सलाह लें।"
+    },
+    "32": {
+      "classId": 32,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Septoria Leaf Spot",
+      "nameEn": "Tomato Septoria Leaf Spot",
+      "nameHi": "टमाटर का सेप्टोरिया पत्ती धब्बा",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Numerous small circular spots with dark brown borders and lighter gray-white centers, starting on lower leaves.",
+      "summaryHi": "निचली पत्तियों से शुरू होने वाले बहुत से छोटे गोल धब्बे जिनके किनारे गहरे भूरे और बीच का हिस्सा हल्का सलेटी-सफ़ेद होता है।",
+      "alternativeExplanationsEn": [
+        "Early Blight (larger ringed spots) or Bacterial Spot can appear very similar."
+      ],
+      "alternativeExplanationsHi": [
+        "अगेती झुलसा (बड़े छल्लेदार धब्बे) और बैक्टीरियल स्पॉट भी इससे मिलते-जुलते दिख सकते हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Remove heavily spotted lower leaves gently and avoid overhead watering.",
+        "Add straw/organic mulch around the plant base to stop soil splash."
+      ],
+      "immediatePrecautionsHi": [
+        "बहुत अधिक धब्बों वाली निचली पत्तियाँ सावधानी से हटाएँ और ऊपर से सिंचाई बंद करें।",
+        "पौधों के चारों ओर सूखी पलवार (मल्च) डालें।"
+      ],
+      "inspectMonitorEn": [
+        "Check if spots have tiny black dots in their light centers and track upward spread."
+      ],
+      "inspectMonitorHi": [
+        "ध्यान दें कि क्या धब्बों के हल्के बीच में बारीक काले बिंदु हैं और वे ऊपर बढ़ रहे हैं या नहीं।"
+      ],
+      "preventiveMeasuresEn": [
+        "Stake plants, control solanaceous weeds, and clean up crop residue after harvest."
+      ],
+      "preventiveMeasuresHi": [
+        "पौधों को सहारा दें, खरपतवार हटाएँ और कटाई के बाद अवशेष साफ करें।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not prune or handle wet plants; avoid unprescribed chemical mixes."
+      ],
+      "avoidWhenUncertainHi": [
+        "भीगे पौधों की छंटाई न करें और बिना सलाह दवाइयों का मिश्रण न छिड़कें।"
+      ],
+      "expertReferralEn": "Speak to your district KVK or 1800-180-1551 if defoliation is exposing fruits to sunscald.",
+      "expertReferralHi": "यदि पत्तियाँ झड़ने से फल धूप में झुलस रहे हैं, तो KVK या 1800-180-1551 पर संपर्क करें।"
+    },
+    "33": {
+      "classId": 33,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Spider Mites or Two-spotted Spider Mite",
+      "nameEn": "Tomato Spider Mites Damage",
+      "nameHi": "टमाटर में मकड़ी (स्पाइडर माइट्स) का प्रकोप",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Tiny yellow/white stippling speckles on leaves, bronzing, and sometimes very fine webbing underneath during hot dry weather.",
+      "summaryHi": "गर्म और सूखे मौसम में पत्तियों पर बारीक पीले-सफ़ेद बिंदु, तांबे जैसा रंग और पत्ती के नीचे महीन जाला दिख सकता है।",
+      "alternativeExplanationsEn": [
+        "Thrips, whitefly feeding, or nutrient deficiency (iron/zinc) can also cause leaf speckling or bronzing."
+      ],
+      "alternativeExplanationsHi": [
+        "थ्रिप्स, सफ़ेद मक्खी या सूक्ष्म पोषक तत्व की कमी से भी पत्तियाँ पीली या धब्बेदार हो सकती हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Tap a suspect leaf gently over a clean white paper sheet and look closely for tiny moving dots (mites).",
+        "Check the underside of leaves for ultra-fine webbing.",
+        "Reduce plant dust and water stress through timely root irrigation."
+      ],
+      "immediatePrecautionsHi": [
+        "प्रभावित पत्ती को साफ़ सफ़ेद कागज़ पर हल्के से झटक कर देखें — बहुत बारीक चलते हुए कण (माइट्स) दिख सकते हैं।",
+        "पत्ती की निचली सतह पर बारीक मकड़ी का जाला जाँचें।",
+        "खेत में अत्यधिक धूल और पानी की कमी से पौधों को बचाएँ।"
+      ],
+      "inspectMonitorEn": [
+        "Check field borders near dusty roads first, as mites often start there."
+      ],
+      "inspectMonitorHi": [
+        "कच्ची सड़क या धूल वाले किनारे के पौधों से जाँच शुरू करें — माइट्स अक्सर वहीं से बढ़ते हैं।"
+      ],
+      "preventiveMeasuresEn": [
+        "Keep field borders weed-free and avoid indiscriminate broad-spectrum insecticides that kill natural mite predators."
+      ],
+      "preventiveMeasuresHi": [
+        "मेड़ों के खरपतवार साफ रखें और अनावश्यक तेज कीटनाशक न छिड़कें क्योंकि वे मित्र कीटों को भी मारते हैं।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray fungicides for mite damage — fungicides do not control spider mites!"
+      ],
+      "avoidWhenUncertainHi": [
+        "मकड़ी/माइट की समस्या में फफूंदनाशी न छिड़कें — इससे माइट नियंत्रित नहीं होते!"
+      ],
+      "expertReferralEn": "Confirm mite presence with your KVK entomology expert or call 1800-180-1551 for safe miticide/neem-based guidance.",
+      "expertReferralHi": "सुरक्षित नियंत्रण के लिए अपने KVK कीट विशेषज्ञ या किसान कॉल सेंटर (1800-180-1551) से पुष्टि और सलाह लें।"
+    },
+    "34": {
+      "classId": 34,
+      "cropId": "tomato",
+      "rawLabel": "Tomato with Target Spot",
+      "nameEn": "Tomato Target Spot",
+      "nameHi": "टमाटर का टार्गेट स्पॉट रोग",
+      "isHealthy": false,
+      "severityHint": "medium",
+      "summaryEn": "Brown lesions with faint concentric rings and yellow margins on leaves; can affect stems and fruit in warm humid weather.",
+      "summaryHi": "पत्तियों पर भूरे धब्बे जिनमें हल्के गोल घेरे और पीला किनारा होता है; गर्म-नमी वाले मौसम में तने व फल भी प्रभावित हो सकते हैं।",
+      "alternativeExplanationsEn": [
+        "Early Blight and Bacterial Spot look very similar in photos."
+      ],
+      "alternativeExplanationsHi": [
+        "अगेती झुलसा और बैक्टीरियल स्पॉट फोटो में बिल्कुल एक जैसे लग सकते हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Remove severely damaged lower leaves near the ground and improve airflow between rows.",
+        "Water at the root zone in morning hours so leaves stay dry overnight."
+      ],
+      "immediatePrecautionsHi": [
+        "जमीन के पास की बहुत खराब निचली पत्तियाँ हटाएँ और हवा का संचार सुधारें।",
+        "सुबह के समय जड़ के पास पानी दें ताकि रात भर पत्तियाँ सूखी रहें।"
+      ],
+      "inspectMonitorEn": [
+        "Check stems and ripening fruits for sunken dark spots."
+      ],
+      "inspectMonitorHi": [
+        "तनों और पकते फलों पर गहरे धँसे हुए धब्बों की जाँच करें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Use staking, mulching, and crop rotation with non-solanaceous crops."
+      ],
+      "preventiveMeasuresHi": [
+        "पौधों को सहारा दें, मल्चिंग करें और फसल चक्र अपनाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Avoid unverified fungicide mixtures."
+      ],
+      "avoidWhenUncertainHi": [
+        "बिना सलाह के दवाइयों के मिश्रण का छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Consult your KVK plant protection specialist if fruits develop lesions.",
+      "expertReferralHi": "यदि फलों पर भी दाग दिखने लगें, तो KVK पौध संरक्षण विशेषज्ञ से मिलें।"
+    },
+    "35": {
+      "classId": 35,
+      "cropId": "tomato",
+      "rawLabel": "Tomato Yellow Leaf Curl Virus",
+      "nameEn": "Tomato Yellow Leaf Curl Virus (Possible)",
+      "nameHi": "टमाटर का पर्ण कुंचन / लीफ कर्ल वायरस (संभावित)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Upward curling/cupping of young leaves, yellowing of leaf edges, stunted bushy growth — commonly spread by whiteflies.",
+      "summaryHi": "नई पत्तियों का ऊपर की ओर मुड़ना/सिकुड़ना, किनारों का पीला पड़ना और पौधे का बौना रहना — यह अक्सर सफ़ेद मक्खी से फैलता है।",
+      "alternativeExplanationsEn": [
+        "Broad mite/thrips feeding, herbicide drift (2,4-D), or heat/water stress can also curl tomato leaves."
+      ],
+      "alternativeExplanationsHi": [
+        "माइट्स/थ्रिप्स का हमला, खरपतवारनाशी की हवा या तेज गर्मी से भी टमाटर की पत्तियाँ मुड़ सकती हैं।"
+      ],
+      "immediatePrecautionsEn": [
+        "Check the undersides of young leaves early morning for tiny white flies (whitefly).",
+        "If only 1–2 young plants show clear severe viral stunting and curling, roguing (removing them carefully in a bag) helps stop spread to healthy plants — confirm with an expert first if unsure.",
+        "Note: Viral infection inside a plant cannot be cured by spraying fungicides."
+      ],
+      "immediatePrecautionsHi": [
+        "सुबह के समय नई पत्तियों के नीचे छोटी सफ़ेद मक्खी (व्हाइटफ्लाई) की जाँच करें।",
+        "ध्यान रखें: वायरस रोग किसी फफूंदनाशी छिड़काव से ठीक नहीं होता। यदि केवल 1–2 शुरुआती पौधे पूरी तरह सिकुड़े हों, तो विशेषज्ञ की सलाह से उन्हें सावधानी से खेत से बाहर हटाया जाता है।",
+        "सफ़ेद मक्खी के रोकथाम के लिए पीला चिपचिपा जाल (येलो स्टिकी ट्रैप) उपयोगी होता है।"
+      ],
+      "inspectMonitorEn": [
+        "Count how many plants are affected and check neighbouring weeds (like Parthenium/Ageratum) that host whiteflies."
+      ],
+      "inspectMonitorHi": [
+        "देखें कितने पौधे प्रभावित हैं और खेत के आस-पास के खरपतवार हटाएँ जहाँ सफ़ेद मक्खी पनपती है।"
+      ],
+      "preventiveMeasuresEn": [
+        "Grow tomato nursery under fine insect-proof net, use yellow sticky traps, and choose tolerant varieties recommended by KVK."
+      ],
+      "preventiveMeasuresHi": [
+        "बिचड़ा कीट-रोधी जाली (इंसेक्ट नेट) में तैयार करें, पीले चिपचिपे ट्रैप लगाएँ और KVK द्वारा अनुशंसित सहनशील किस्में बोएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not waste money spraying antibiotics or fungicides thinking they cure a virus.",
+        "Do not uproot the whole field without confirming whether leaf curl is mite-caused or viral."
+      ],
+      "avoidWhenUncertainHi": [
+        "वायरस समझकर बिना कारण महंगे फफूंदनाशी न छिड़कें।",
+        "माइट या दवा के असर से मुड़ी पत्तियों को वायरस समझकर पूरा खेत न उखाड़ें — पहले पुष्टि करें।"
+      ],
+      "expertReferralEn": "Show affected plants and check for whiteflies/mites with your district KVK or call 1800-180-1551.",
+      "expertReferralHi": "सफ़ेद मक्खी या माइट की पुष्टि और सुरक्षित प्रबंधन के लिए KVK या 1800-180-1551 पर बात करें।"
+    },
+    "36": {
+      "classId": 36,
+      "cropId": "tomato",
+      "rawLabel": "Tomato Mosaic Virus",
+      "nameEn": "Tomato Mosaic Virus (Possible)",
+      "nameHi": "टमाटर का मोज़ेक वायरस (संभावित)",
+      "isHealthy": false,
+      "severityHint": "high",
+      "summaryEn": "Light and dark green mottled/patchy pattern on leaves, sometimes distorted narrow 'fern-like' leaflets.",
+      "summaryHi": "पत्तियों पर हल्के और गहरे हरे रंग के चितकबरे (मोज़ेक) धब्बे और कभी-कभी पत्तियों का पतला व टेढ़ा-मेढ़ा होना।",
+      "alternativeExplanationsEn": [
+        "Iron, zinc, or nitrogen imbalance, or herbicide drift, can produce mottled yellowing that resembles mosaic virus."
+      ],
+      "alternativeExplanationsHi": [
+        "लोहा, जिंक या अन्य पोषक तत्व की कमी और खरपतवारनाशी के असर से भी पत्ती पर चितकबरापन आ सकता है।"
+      ],
+      "immediatePrecautionsEn": [
+        "Wash hands and tools with soap and water after touching suspect plants before handling healthy tomato plants (mosaic spreads easily by touch).",
+        "Do not use tobacco/khaini while handling tomato seedlings or plants."
+      ],
+      "immediatePrecautionsHi": [
+        "संदिग्ध पौधों को छूने के बाद स्वस्थ पौधों को छूने से पहले हाथ और औज़ार साबुन-पानी से धोएँ — मोज़ेक स्पर्श से तेजी से फैलता है।",
+        "टमाटर की रोपाई या देखभाल करते समय तंबाकू/खैनी छूकर पौधों को हाथ न लगाएँ।"
+      ],
+      "inspectMonitorEn": [
+        "Check if mottling appears primarily on new leaves across scattered plants vs whole-row nutrient yellowing."
+      ],
+      "inspectMonitorHi": [
+        "जाँचें कि चितकबरापन कुछ बिखरे हुए पौधों की नई पत्तियों पर है या पूरे खेत में पोषण की कमी जैसा है।"
+      ],
+      "preventiveMeasuresEn": [
+        "Use certified clean seeds, disinfect nursery tools, and remove crop residues cleanly."
+      ],
+      "preventiveMeasuresHi": [
+        "प्रमाणित स्वच्छ बीज लें, औज़ार साफ रखें और खेत के अवशेष हटाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Do not spray fungicides or antibiotics for viral symptoms."
+      ],
+      "avoidWhenUncertainHi": [
+        "वायरस लक्षणों पर फफूंदनाशी या एंटीबायोटिक छिड़काव न करें।"
+      ],
+      "expertReferralEn": "Consult your district KVK or Kisan Call Centre (1800-180-1551) to distinguish viral mosaic from micronutrient deficiency.",
+      "expertReferralHi": "वायरस और सूक्ष्म पोषक तत्व की कमी में अंतर जानने के लिए KVK या 1800-180-1551 से सलाह लें।"
+    },
+    "37": {
+      "classId": 37,
+      "cropId": "tomato",
+      "rawLabel": "Healthy Tomato Plant",
+      "nameEn": "Healthy Tomato Leaf",
+      "nameHi": "स्वस्थ टमाटर पत्ती",
+      "isHealthy": true,
+      "severityHint": "low",
+      "summaryEn": "The photographed tomato leaf appears healthy within the model's supported classes.",
+      "summaryHi": "मॉडल के अनुसार फोटो में दिख रही टमाटर की पत्ती स्वस्थ प्रतीत होती है।",
+      "alternativeExplanationsEn": [
+        "Bacterial wilt, blossom-end rot on fruits, fruit borers, or root-knot nematodes are not visible on a single healthy leaf photo."
+      ],
+      "alternativeExplanationsHi": [
+        "उकठा रोग (विल्ट), फल छेदक, फल सड़न या जड़ की गाँठ एक स्वस्थ पत्ती के फोटो में नहीं दिखते।"
+      ],
+      "immediatePrecautionsEn": [
+        "Continue checking undersides of leaves, flowers, and fruit set regularly."
+      ],
+      "immediatePrecautionsHi": [
+        "पत्तियों के निचले हिस्से, फूलों और फलों की नियमित जाँच जारी रखें।"
+      ],
+      "inspectMonitorEn": [
+        "Check soil moisture consistency and watch for sudden afternoon wilting."
+      ],
+      "inspectMonitorHi": [
+        "मिट्टी की नमी संतुलित रखें और दोपहर में अचानक पौधा मुरझाने पर ध्यान दें।"
+      ],
+      "preventiveMeasuresEn": [
+        "Maintain staking, mulching, and yellow sticky traps for early pest monitoring."
+      ],
+      "preventiveMeasuresHi": [
+        "पौधों को सहारा दें, मल्चिंग करें और कीट निगरानी के लिए स्टिकी ट्रैप लगाएँ।"
+      ],
+      "avoidWhenUncertainEn": [
+        "Avoid spraying chemicals preventively when plants are healthy."
+      ],
+      "avoidWhenUncertainHi": [
+        "स्वस्थ फसल पर अनावश्यक रसायन न छिड़कें।"
+      ],
+      "expertReferralEn": "Contact KVK or 1800-180-1551 if you see fruit rot or sudden plant wilting.",
+      "expertReferralHi": "फल सड़न या अचानक पौधा सूखने पर KVK या 1800-180-1551 से संपर्क करें।"
+    }
+  },
+  "generalFallback": {
+    "summaryEn": "Offline assessment could not confirm a specific condition with high confidence, or this crop is outside the local model's trained coverage.",
+    "summaryHi": "ऑफ़लाइन मॉडल इस फोटो/फसल के लिए निश्चित अनुमान नहीं दे सका, या यह फसल स्थानीय मॉडल के दायरे से बाहर है।",
+    "immediatePrecautionsEn": [
+      "Take a closer, well-lit photo of a single affected leaf against a plain background if your crop is Maize, Potato, Tomato, or Bell Pepper.",
+      "Check at least 5–10 plants across the field: look at leaf undersides, stems, and roots near the soil.",
+      "Check whether irrigation water is stagnating or soil is overly dry."
+    ],
+    "immediatePrecautionsHi": [
+      "यदि आपकी फसल मक्का, आलू, टमाटर या शिमला मिर्च है, तो अच्छी रोशनी में एक प्रभावित पत्ती का नज़दीकी और साफ़ फोटो दोबारा लें।",
+      "खेत में 5–10 पौधों को करीब से देखें: पत्ती की निचली सतह, तना और जड़ के पास मिट्टी की जाँच करें।",
+      "जाँचें कि कहीं खेत में पानी भरा तो नहीं है या मिट्टी अधिक सूखी तो नहीं है।"
+    ],
+    "inspectMonitorEn": [
+      "Look for insects (caterpillars, aphids, whiteflies, stem borers) on leaf undersides and growing shoots.",
+      "Observe whether yellowing is uniform across whole leaves (nutrient/water stress) or appears as localized spots/lesions."
+    ],
+    "inspectMonitorHi": [
+      "पत्तियों के नीचे और नए कल्लों पर कीट (इल्ली, माहू, सफ़ेद मक्खी, तना छेदक) की जाँच करें।",
+      "देखें कि पीलापन पूरी पत्ती में एक जैसा है (खाद/पानी की कमी) या अलग-अलग धब्बों के रूप में है।"
+    ],
+    "preventiveMeasuresEn": [
+      "Keep field bunds clean, ensure good drainage, and avoid working inside wet fields.",
+      "If connected to the internet, you can optionally ask KisanDrishti's online Gemini second-opinion assistant."
+    ],
+    "preventiveMeasuresHi": [
+      "खेत और मेड़ों को साफ रखें, जल निकासी ठीक रखें और भीगे खेत में काम करने से बचें।",
+      "इंटरनेट उपलब्ध होने पर आप चाहें तो ऑनलाइन Gemini दूसरी राय (Second Opinion) की मदद ले सकते हैं।"
+    ],
+    "avoidWhenUncertainEn": [
+      "Never buy or spray mixed chemical pesticides/fungicides without a clear diagnosis from an agricultural expert.",
+      "Do not apply high doses of urea when root or disease stress is suspected."
+    ],
+    "avoidWhenUncertainHi": [
+      "बिना पक्की पहचान और विशेषज्ञ सलाह के बाज़ार से कोई भी मिली-जुली रासायनिक दवा या कीटनाशक न छिड़कें।",
+      "रोग या जड़ तनाव के संदेह में अधिक यूरिया न डालें।"
+    ],
+    "expertReferralEn": "Show fresh plant samples or clear photos to your district Krishi Vigyan Kendra (KVK), Block Agriculture Officer (BAO), or call Kisan Call Centre toll-free at 1800-180-1551.",
+    "expertReferralHi": "सही पहचान के लिए ताज़ा पत्ती/पौधे का नमूना या साफ़ फोटो अपने जिले के कृषि विज्ञान केंद्र (KVK), प्रखंड कृषि कार्यालय ले जाएँ या किसान कॉल सेंटर के टोल-फ्री नंबर 1800-180-1551 पर बात करें।"
+  }
+}
